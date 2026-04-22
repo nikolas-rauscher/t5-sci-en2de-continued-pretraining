@@ -2,7 +2,7 @@
 # Diese Umgebung verwendet NumPy 2.x für DataTrove-Kompatibilität mit spaCy 3.8+
 
 # --------- core dependencies --------- #
-numpy>=2.0  # NumPy 2.x für DataTrove + spaCy 3.8+ Kompatibilität
+numpy>=2.4.4  # NumPy 2.x für DataTrove + spaCy 3.8+ Kompatibilität
 pandas>=1.5.3
 python-dotenv  # Environment variable loading
 
