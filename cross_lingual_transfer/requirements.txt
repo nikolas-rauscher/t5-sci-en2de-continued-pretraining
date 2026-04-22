@@ -6,7 +6,7 @@ wechsel
 
 # HuggingFace ecosystem
 transformers>=4.20.0
-datasets>=2.0.0
+datasets>=4.8.4
 tokenizers>=0.13.0
 huggingface_hub>=0.16.0
 accelerate>=0.20.0
