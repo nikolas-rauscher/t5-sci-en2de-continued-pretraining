@@ -14,7 +14,7 @@ hf_xet  # For optimized Xet Storage downloads
 
 # PyTorch and training
 torch>=1.12.0
-lightning>=2.0.0
+lightning>=2.6.1
 torchmetrics>=0.11.0
 
 # Data handling
